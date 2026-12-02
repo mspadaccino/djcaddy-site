@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DjCaddy — see your whole music library, build sets that flow</title>
-<meta name="description" content="DjCaddy maps your entire DJ library by how the tracks sound, plans the arc of a set, and writes hot cues straight into rekordbox. Runs on your Mac. 7-day free trial.">
+<meta name="description" content="DjCaddy maps your entire DJ library by how the tracks sound, plans the arc of a set, and writes hot cues straight into rekordbox and Engine DJ. Runs on your Mac. 7-day free trial.">
 <meta property="og:title" content="DjCaddy — see your whole library, build sets that flow">
 <meta property="og:description" content="From thousands of files to a set that flows, without scrolling. 7-day free trial, no account.">
 <meta property="og:image" content="img/og.png">
@@ -101,10 +101,10 @@
       <h1>Thousands of tracks.<br>One picture. <span>A set that flows.</span></h1>
       <p class="lede">DjCaddy listens to every track in your library and draws it as a map where
         things that sound alike sit together. Click a track, see what mixes out of it, draw the arc
-        of your set — then write the cues straight into rekordbox.</p>
+        of your set — then write the cues straight into rekordbox and Engine DJ.</p>
       <div class="cta">
         <a class="btn primary" href="https://github.com/mspadaccino/djcaddy-site/releases/latest/download/DjCaddy.dmg">Download for macOS <small>free 7-day trial · 800 MB · Apple silicon</small></a>
-        <a class="btn ghost" href="#buy">Buy a licence · €49</a>
+        <a class="btn ghost" href="#buy">Buy a licence · €29</a>
       </div>
       <p class="fine">No account. No upload. Your music never leaves your Mac.
         Requires macOS 13 or newer. macOS only for now — <a href="#faq">why</a>.</p>
@@ -150,26 +150,29 @@
 
   <!-- FEATURES -->
   <section id="features">
-    <h2>Four tools, one library.</h2>
-    <p class="sub">They are the four tabs of the app. Under all of them, one player with the waveform.</p>
+    <h2>Three tabs, one library.</h2>
+    <p class="sub">They are the three tabs of the app. Under all of them, one player with the waveform.</p>
     <div class="grid">
       <div class="card wide"><h3>🧭 Navigator</h3>
         <p>The map, and the Set Curator beside it: grow a chain one track at a time from ranked candidates,
           let <b>Auto chain</b> plan the run from here to a track you name, tune a <b>Radio Mix</b> from a group
           you like, or type what you want — <em>"synth pop anni 80, solo extended"</em> — and get a playlist.
-          Export as M3U8 or rekordbox XML.</p>
+          Keep it on the shelf, and <b>Sync</b> the shelf with Engine DJ and rekordbox.</p>
         <div class="shot"><!-- SCREENSHOT 2: Set Curator with the chain on the left and candidates on the right; Camelot wheel visible. --><img src="img/curator.png" alt="Set Curator" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Screenshot: Set Curator — chain, candidates, Camelot wheel'}))"></div></div>
       <div class="card wide"><h3>🌊 Cue Finder</h3>
-        <p>Phrase boundaries suggested on the waveform; check them by ear, tick which become hot cues
-          (pads A–H) and which memory cues, and write them <b>straight into the rekordbox library</b>.
-          No XML round-trip.</p>
+        <p>Phrases and drops suggested on the waveform; check them by ear and tick which take the eight pads.
+          Every phrase lasts exactly 4, 8, 16 or 32 bars and its pad has the colour of that length: launch the
+          next track from a cue of the same colour and the two phrases end together. Each drop gets a pre-drop
+          8 bars earlier, for the drop swap. An <b>Emergency loop</b> holds the outro on a block without voice,
+          so the outgoing track never runs out. One click writes the pads <b>straight into rekordbox</b>
+          (A–H, for the CDJs) <b>and into Engine DJ</b> (1–8, for the Denon). No XML round-trip.</p>
         <div class="shot"><!-- SCREENSHOT 3: Cue Finder with the waveform, phrase markers and the hot cue ticks. --><img src="img/cues.png" alt="Cue Finder" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Screenshot: Cue Finder — waveform with phrase markers and the pads ticked'}))"></div></div>
-      <div class="card"><h3>🏷️ Tag Maker</h3>
-        <p>Genre and mood inferred by the model and written into the files' own tags — a track can be
-          Minimal <em>and</em> Deep House, and both are kept. Your library gets the metadata it never had.</p></div>
-      <div class="card"><h3>📁 File Analysis</h3>
-        <p>Duplicates, junk, files that will not open — and a quarantine plan you review before it runs.
-          The library stays honest as it grows.</p></div>
+      <div class="card"><h3>📁 Collection</h3>
+        <p>The folder that holds your library. <b>↻ Refresh</b> keeps the map in step with it, and can write
+          the model's genre and mood into the files' own tags — a track can be Minimal <em>and</em> Deep House.</p></div>
+      <div class="card"><h3>🧹 File analysis and backup</h3>
+        <p>Duplicates, junk, files that will not open — and a quarantine you review before anything moves.
+          <b>Backup</b> copies the collection to another disk.</p></div>
     </div>
   </section>
 
@@ -179,7 +182,8 @@
     <p class="sub">Every tool writes into the same playlist, and the playlist is a curve: one dot per track,
       the height whatever you choose to read — BPM, energy, mood. A set that climbs, holds and lets go
       looks like one. The roughest transition is named, repeats are tinted, and <b>Create chapters</b>
-      splits the run into intro, buildup, tension, climax and release. Export as M3U8 or rekordbox XML.</p>
+      splits the run into intro, buildup, tension, climax and release. Export as M3U8 or rekordbox XML,
+      or sync it to Engine DJ and rekordbox.</p>
     <div class="shot">
       <!-- SCREENSHOT 4: the Playlist tab with the table and the height curve under it, "Height means BPM". -->
       <img src="img/playlist.png" alt="The Playlist: the tracks in order, and under them the curve of the set with one dot per track, height by BPM" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Screenshot: Playlist — the table and the curve of the set'}))">
@@ -197,13 +201,13 @@
         <ul><li>7 days, every feature</li><li>No account, no card, no email</li><li>Your data stays on your Mac</li></ul>
         <a class="btn ghost" href="https://github.com/mspadaccino/djcaddy-site/releases/latest/download/DjCaddy.dmg">Download for macOS</a></div>
       <div class="card"><h3>Licence · launch price</h3>
-        <div class="amount">€49 <s>€69</s></div>
+        <div class="amount">€29 <s>€49</s></div>
         <ul><li>One-time payment, no subscription</li><li>Valid on one computer — a new Mac gets a new key, free</li><li>Pay with PayPal or a card, through PayPal</li></ul>
         <form id="order" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
           <input type="hidden" name="cmd" value="_xclick">
           <input type="hidden" name="business" value="mspadaccino@gmail.com">
           <input type="hidden" name="item_name" value="DjCaddy licence">
-          <input type="hidden" name="amount" value="49.00">
+          <input type="hidden" name="amount" value="29.00">
           <input type="hidden" name="currency_code" value="EUR">
           <input type="hidden" name="no_shipping" value="1">
           <input type="hidden" name="no_note" value="1">
@@ -213,7 +217,7 @@
           <label for="machine">Your machine code <span class="dimtxt">— in DjCaddy, click the <em>Trial</em> badge and press <em>Copy</em></span></label>
           <input id="machine" placeholder="1A2B-3C4D-5E6F-7A8B" autocomplete="off" spellcheck="false" maxlength="19" required pattern="[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}">
           <p class="dimtxt" id="machine-hint">Paste it exactly as the app shows it: your key is made for that code, and only that Mac will accept it.</p>
-          <button class="btn primary" type="submit" id="pay" disabled>Pay €49 with PayPal <small>PayPal account or card · you are sent to paypal.com</small></button>
+          <button class="btn primary" type="submit" id="pay" disabled>Pay €29 with PayPal <small>PayPal account or card · you are sent to paypal.com</small></button>
           <p class="dimtxt">Your key goes to your PayPal email within 24 hours, usually much sooner. Prefer another way to pay? <a href="mailto:mspadaccino@gmail.com?subject=DjCaddy%20licence">Write to me</a>.</p>
           <div id="thanks" class="thanks" hidden><b>Thank you.</b> Your licence key is on its way to your PayPal email address — within 24 hours, usually much sooner. Your trial keeps working meanwhile. Keep the PayPal receipt: it is what you send if you ever change Mac.</div>
         </form>
@@ -230,9 +234,10 @@
     <details><summary>How long does the analysis take?</summary><p>About five seconds per track on Apple silicon.
       A 20,000-track library is a night; 90,000 is a few days of background work. It is resumable — stop it, use the
       Mac, pick it up later — and the map is already useful after the first few thousand tracks.</p></details>
-    <details><summary>Does it work with rekordbox / Serato / Traktor?</summary><p>Any library of mp3 and flac files.
-      Playlists export as M3U8 (everything reads it) and as rekordbox XML. Hot cues and memory cues are written
-      directly into the rekordbox 6/7 database — for other software, export the XML.</p></details>
+    <details><summary>Does it work with rekordbox / Engine DJ / Serato / Traktor?</summary><p>Any library of mp3 and flac files.
+      Playlists sync with Engine DJ and rekordbox, and export as M3U8 (everything reads it) and rekordbox XML.
+      Hot cues and loops are written directly into the rekordbox 6/7 database and into the Engine DJ library
+      of the track's drive — for other software, export the XML.</p></details>
     <details><summary>Is there a Windows version?</summary><p>Not for now. The library that listens to the
       tracks and builds the map has no Windows release, so a Windows DjCaddy could only open a map made on a Mac.
       That is not a product worth selling yet. If Windows is what you play on, leave your email and you will
